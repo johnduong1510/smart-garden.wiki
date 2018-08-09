@@ -3,7 +3,7 @@ My name Vy Luan Duong, graduated as engineering in major Computer Engineering Te
 - This "Smart Garden" is a IoT (Internet of Things) device which can monitor environment such as temperature, humidity and soil humidity. It also can water garden automatically or manual through Android application or website.
 - My sensors used in this project:
 * DHT11 humidity and temperature sensor 
-![DHT11 Pinout](https://imgur.com/a/f9jqJDf)
+<blockquote class="imgur-embed-pub" lang="en" data-id="7JnlMlz"><a href="//imgur.com/7JnlMlz"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 
 
