@@ -23,7 +23,7 @@ Mobile application images:
 2. [https://imgur.com/hRj4Ner](https://imgur.com/hRj4Ner)
 3. [https://imgur.com/yRORdHk](https://imgur.com/yRORdHk)
 
-Full pin out and connection diagram stm32f4 and those sensors in my report. Also algorithms.
+Full pin out and connection diagram stm32f4 and those sensors in my report (Graduation Thesis.doc). Included algorithms.
 
 
 
