@@ -1,6 +1,6 @@
 Welcome to my graduation thesis. 
 My name Vy Luan Duong, graduated as engineering in major Computer Engineering Technology at Ho Chi Minh City University Of Technology And Education.
-- This "Smart Garden" is a IoT (Internet of Things) device which can monitor environment such as temperature, humidity and soil humidity. It also can water garden automatically or manual through Android application or website.
+- This "Smart Garden" is a IoT (Internet of Things) device which can monitor environment such as temperature, humidity and soil humidity. It also can water garden automatically or manual through Android application or website. Setting threshold to automatically water.
 - My sensors used in this project:
 * DHT11 humidity and temperature sensor : 
 1. Image pin out: [https://imgur.com/7JnlMlz](https://imgur.com/7JnlMlz) 
@@ -12,6 +12,16 @@ My name Vy Luan Duong, graduated as engineering in major Computer Engineering Te
 
 * Soil humidity sensor 
 1. Image and pin out: [https://imgur.com/hGmzuT3](https://imgur.com/hGmzuT3) and [https://imgur.com/60yVbe0](https://imgur.com/60yVbe0)
+
+Website Images:
+1. [https://imgur.com/gjCr18J](https://imgur.com/gjCr18J)
+2. [https://imgur.com/6Djojd1](https://imgur.com/6Djojd1)
+3. [https://imgur.com/9U59Ef6](https://imgur.com/9U59Ef6)
+
+Mobile application images:
+1. [https://imgur.com/BrT2Q8E](https://imgur.com/BrT2Q8E)
+2. [https://imgur.com/hRj4Ner](https://imgur.com/hRj4Ner)
+3. [https://imgur.com/yRORdHk](https://imgur.com/yRORdHk)
 
 Full pin out and connection diagram stm32f4 and those sensors in my report. Also algorithms.
 
