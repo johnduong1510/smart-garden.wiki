@@ -10,6 +10,11 @@ My name Vy Luan Duong, graduated as engineering in major Computer Engineering Te
 1. Pin out: [https://imgur.com/jfTW6RD](https://imgur.com/jfTW6RD)
 2. AT commands please visit here for details: [https://www.espressif.com/sites/default/files/documentation/4a-esp8266_at_instruction_set_en.pdf](https://www.espressif.com/sites/default/files/documentation/4a-esp8266_at_instruction_set_en.pdf)
 
+* Soil humidity sensor 
+1. Image and pin out: [https://imgur.com/hGmzuT3](https://imgur.com/hGmzuT3) and [https://imgur.com/60yVbe0](https://imgur.com/60yVbe0)
+
+Full pin out and connection diagram stm32f4 and those sensors in my report. Also algorithms.
+
 
 
 
